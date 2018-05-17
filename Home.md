@@ -1,6 +1,6 @@
 # Arduino-kompatibles Solarlicht mit Supercaps
 ## Artikel auf myembedded.de
-[Solarzellen, Supercaps und ein kleiner Mikrocontroller](https://www.myembedded.de/2016/08/11/solarzellen-supercaps-und-ein-kleiner-mikrocontroller-2/)
+[Solarzellen, Supercaps und ein kleiner Mikrocontroller](https://github.com/t4n/arduino-solar/blob/master/Solarlicht-GitHub.pdf)
 ## Schaltung
 [Schaltung als PDF-Datei](https://github.com/t4n/arduino-solar/blob/master/schem/Schaltung.pdf)
 ## Layout
